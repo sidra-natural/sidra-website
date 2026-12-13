@@ -26,7 +26,7 @@
 .cb-cta{display:inline-flex;align-items:center;gap:14px;margin-top:clamp(20px,2.6vw,30px);min-height:54px;padding:12px 30px;border:1px solid var(--gold);border-radius:99px;color:var(--gold);font-weight:700;font-size:clamp(15px,1.4vw,18px);transition:background-color .2s,color .2s}
 .cb-cta span{font:20px/1 serif}
 .cb-cta:hover,.cb-cta:focus-visible{background:var(--gold);color:var(--deep)}
-.cb-mobile-art{display:none}
+.cb-mobile-art{display:none;color:var(--gold)}
 .cb-art-col{position:relative;display:grid;place-items:center;min-width:0;color:var(--gold)}
 .cb-art-col::before{content:'';position:absolute;width:82%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(201,168,106,.22),rgba(201,168,106,0) 62%)}
 .cb-art-col svg{position:relative;width:min(100%,420px);color:var(--gold)}
@@ -34,6 +34,12 @@
 .cb-art-col .cb-ring{fill:var(--deep);fill-opacity:1;stroke:currentColor;stroke-width:1.5}
 .cb-art-col .cb-ring2{fill:none;stroke:currentColor;stroke-width:1;stroke-dasharray:2.6 3.4}
 .cb-art-col .fglyph{fill:currentColor;fill-opacity:1;stroke:none}
+.contact-b svg .st{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.contact-b svg .stalk{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+.contact-b svg .vein{fill:none;stroke:currentColor;stroke-width:1.1;stroke-linecap:round;opacity:.6}
+.contact-b svg g>path{fill:currentColor;fill-opacity:.18;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round}
+.contact-b svg .berry{fill:currentColor;fill-opacity:1;stroke:none}
+
 @media(max-width:900px){
  .cb-in{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
  .cb-art-col{display:none}
