@@ -11,3 +11,11 @@
 @media(max-width:359px){.wrap{width:calc(100% - 30px)}.top nav{gap:12px}.product h4{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 .tree-panel::before,.tree-panel::after{content:'';position:absolute;pointer-events:none;inset:9px;border:1px solid var(--light);border-radius:2px}.tree-panel::after{inset:0;border:0;background:none}.stage-note{z-index:2}.tree-button{max-width:min(700px,94%);width:100%}.tree{width:100%;filter:none}.story-lede{color:var(--ink);margin-top:12px;font-size:clamp(18px,1.65vw,23px);line-height:1.52}.directions{margin:22px 0 0;max-width:460px}.directions>div{padding:10px 0;border-block-start:1px solid var(--gold)}.directions dt{font-size:19px;font-weight:700}.directions dd{margin:0;color:var(--ink);font-size:17px}.film-frame{background:var(--cream);border:1px solid var(--gold);padding:clamp(10px,2vw,24px);display:grid;place-items:center}.film-frame video{width:auto;height:min(478px,55vw);aspect-ratio:9/16;background:var(--beige);border-radius:4px;box-shadow:none}@media(max-width:650px){.film-frame video{height:min(460px,123vw)}.directions{margin-top:14px}}
+.contact{scroll-margin-top:12px;background:var(--cream);border-top:1px solid var(--gold);padding-block:clamp(33px,5vw,65px)}
+.contact-in{border:1px solid var(--gold);border-radius:4px;background:var(--beige);padding:clamp(19px,4vw,55px);display:flex;align-items:center;justify-content:space-between;gap:clamp(16px,4vw,44px)}
+.contact-copy h2{font-size:clamp(34px,5vw,65px);line-height:1.14;color:var(--deep);margin-block:6px 11px}
+.contact-copy>p:last-child{color:var(--ink);font-size:clamp(17px,1.55vw,21px);line-height:1.55}
+.contact-button{background:var(--deep);color:var(--white);flex:none;border:1px solid var(--gold);text-align:center;white-space:nowrap}
+.contact-button:hover{background:var(--olive)}
+@media(max-width:650px){.contact-in{align-items:flex-start;flex-direction:column}.top nav{gap:10px}.top .brand img{width:77px;height:40px}.contact-button{font-size:15px;white-space:normal;min-width:0}}
+@media(max-width:359px){.top nav{font-size:13px;gap:7px}.top .brand img{width:65px}}
