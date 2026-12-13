@@ -16,3 +16,7 @@ Design uses supplied Sidra brand assets and El Messiri, with the font license in
 
 Theme and language:
 Two controls in the header switch light/dark and Arabic/English. The choice is remembered in the browser; with no saved choice the site follows the device setting. English runs left-to-right with the same type scale. No dependencies, no external requests.
+
+لوحة شجرة السدر وكارت التواصل بيتبعوا الوضع كمان: في الفاتح بيبقوا على خلفية سدر فاتحة (#E9EEDC) بالرسمة والكلام بالأخضر الغامق مع الذهبي كلمسة، وفي الداكن بيفضلوا زي ما هما.
+
+The tree panel and the contact card also follow the theme: in light mode both sit on a pale sage surface (#E9EEDC) with deep-green drawing and type and gold kept as the accent; in dark mode they keep the deep green treatment.
