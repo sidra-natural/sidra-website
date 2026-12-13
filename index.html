@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F0D8">
+  <meta name="description" content="سدره، مجموعة عناية للشعر والبشرة من شجرة السدر.">
+  <title>سدره | من قلب الطبيعة</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip" href="#main">انتقلي إلى المحتوى</a>
+  <header class="top wrap">
+    <a class="brand" href="#home" aria-label="سدره، الرئيسية"><img src="assets/logo.webp" alt="" width="135" height="53"></a>
+    <nav aria-label="أقسام الموقع"><a href="#collection">المجموعة</a><a href="#story">طريقة الاستخدام</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="sprig" aria-hidden="true">✧</span> عناية للشعر والبشرة</p>
+        <h1 id="headline">نقاء<br><em>من قلب الطبيعة</em></h1>
+        <p class="lede">تبدأ حكاية سدره من ورقة سدر. اكتشفي مجموعتنا للعناية بشعرك وبشرتك.</p>
+        <a class="button button-primary" href="#collection">اكتشفي المجموعة <span aria-hidden="true">↙</span></a>
+      </div>
+      <figure class="hero-plate">
+        <img class="hero-photo" src="assets/scene.webp" alt="شامبو سدره، صابونة سدره ومسحوق السدره على قاعدة حجرية بين أغصان السدر" fetchpriority="high" width="1000" height="914">
+        <figcaption><span>مجموعة سدره</span><span class="fig-index">٣ منتجات <i aria-hidden="true"></i></span></figcaption>
+      </figure>
+    </section>
+    <div class="collection-bg" id="collection">
+      <section class="collection wrap" aria-labelledby="collection-title">
+        <div class="section-head">
+          <div><p class="eyebrow"><span class="sprig" aria-hidden="true">✧</span> من شجرة السدر</p><h2 id="collection-title">وراء كل ورقة حكاية</h2></div>
+          <p>الشامبو، الصابونة ومسحوق السدره. اضغطي على الشجرة عشان تظهر المجموعة.</p>
+        </div>
+        <div class="stage" id="stage">
+          <div class="tree-panel" id="tree-panel">
+            <div class="stage-note" aria-hidden="true"><span>شجرة السدر</span><span>✧</span></div>
+            <button class="tree-button" id="show-products" aria-label="اضغطي على شجرة السدر لفتح المجموعة" type="button" aria-expanded="false" aria-controls="products">
+              <img class="tree" src="assets/tree.svg" alt="" width="600" height="350" loading="lazy">
+              <span class="button button-light">افتحي المجموعة <span aria-hidden="true">+</span></span>
+            </button>
+          </div>
+          <section class="products" id="products" aria-labelledby="products-title">
+            <div class="product-head">
+              <h3 id="products-title" tabindex="-1">مجموعة سدره</h3>
+              <button class="return" id="show-tree" type="button" aria-label="العودة إلى الشجرة"><span aria-hidden="true">×</span> العودة للشجرة</button>
+            </div>
+            <div class="products-grid">
+              <article class="product"><div class="product-picture"><img src="assets/shampoo.webp" loading="lazy" width="450" height="450" alt="زجاجة شامبو سدره بغطاء زيتوني"></div><div class="product-label"><h4>شامبو سدره</h4><p>للعناية بالشعر</p></div></article>
+              <article class="product"><div class="product-picture"><img src="assets/soap.webp" loading="lazy" width="450" height="450" alt="صابونة سدره سوداء بشعار محفور"></div><div class="product-label"><h4>صابونة سدره</h4><p>للعناية بالبشرة</p></div></article>
+              <article class="product"><div class="product-picture"><img src="assets/powder.webp" loading="lazy" width="450" height="450" alt="كيس مسحوق السدره من سدره"></div><div class="product-label"><h4>مسحوق السدره</h4><p>السدر الخام</p></div></article>
+            </div>
+          </section>
+        </div>
+      </section>
+    </div>
+    <section class="story wrap" id="story" aria-labelledby="story-title">
+      <div class="story-copy">
+        <p class="eyebrow"><span class="sprig" aria-hidden="true">✧</span> طريقة الاستخدام</p>
+        <h2 id="story-title">طبيعي من أول ورقة</h2>
+        <p class="story-lede">خطوتين بسيطين مع صابونة وشامبو سدره. شوفي الطريقة في الفيديو.</p>
+        <dl class="directions">
+          <div><dt>صابونة سدره</dt><dd>اغسلي وشّك بيها مرتين في اليوم، وسيبي الرغوة دقيقة قبل الشطف.</dd></div>
+          <div><dt>شامبو سدره</dt><dd>استخدميه مرتين في الأسبوع، على الفروة بس.</dd></div>
+        </dl>
+      </div>
+      <div class="film-frame"><video controls playsinline preload="none" poster="assets/film-poster.webp" aria-label="فيديو طريقة استخدام صابونة وشامبو سدره"><source src="assets/film.mp4" type="video/mp4">متصفحك لا يدعم تشغيل الفيديو.</video></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-in"><a class="brand" href="#home" aria-label="سدره، العودة إلى الأعلى"><img src="assets/logo-white.webp" alt="" width="135" height="53" loading="lazy"></a><p>نقاء من قلب الطبيعة</p><a href="#home" class="up">فوق <span aria-hidden="true">↑</span></a></div>
+  </footer>
+</body>
+</html>
